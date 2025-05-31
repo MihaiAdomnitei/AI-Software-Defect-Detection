@@ -1,0 +1,55 @@
+{
+  "analysis_date": "2025-05-27T14:49:55.273731",
+  "total_files": 2,
+  "defective_files": 2,
+  "average_complexity": 6.5,
+  "results": [
+    {
+      "file": "good_example.py",
+      "class_name": "ConfigManager",
+      "timestamp": "2025-05-27T14:49:55.271662",
+      "has_defects": true,
+      "defect_probability": 0.8,
+      "defect_types": [
+        "resource_leak",
+        "null_pointer"
+      ],
+      "metrics": {
+        "cyclomatic_complexity": 4,
+        "cognitive_complexity": 3,
+        "lines_of_code": 21,
+        "halstead_volume": 0.0
+      },
+      "detected_patterns": {
+        "resource_leak": 1,
+        "logic_error": 0,
+        "performance_issue": 0,
+        "null_pointer": 9
+      }
+    },
+    {
+      "file": "bad_example.py",
+      "class_name": "FileProcessor",
+      "timestamp": "2025-05-27T14:49:55.273727",
+      "has_defects": true,
+      "defect_probability": 0.8333333333333334,
+      "defect_types": [
+        "cognitive_overload",
+        "resource_leak",
+        "null_pointer"
+      ],
+      "metrics": {
+        "cyclomatic_complexity": 9,
+        "cognitive_complexity": 54,
+        "lines_of_code": 32,
+        "halstead_volume": 313.8225751427889
+      },
+      "detected_patterns": {
+        "resource_leak": 1,
+        "logic_error": 0,
+        "performance_issue": 0,
+        "null_pointer": 22
+      }
+    }
+  ]
+}
